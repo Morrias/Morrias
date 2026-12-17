@@ -67,6 +67,21 @@ class LorenzoGuiducci:
 
 ```
 
+# ⚡ Featured Projects
+
+| Project | Description | Tech Stack | Status |
+| --- | --- | --- | --- |
+| **🦾 OpenVLA + TIAGo** | Fine-tuning vision-language-action models on wrist-camera streams for precise target grasping and real-world manipulation tasks. | `PyTorch` `OpenVLA` `ROS` `TIAGo` | 🟢 Active |
+| **📹 Hand-Eye Dataset Pipeline** | Standardized demonstration collection pipeline that combines wrist-camera observations and arm poses into RLDS datasets compatible with Open X-Embodiment workflows. | `TFDS` `NumPy` `ROS` `OpenCV` | 🟢 Active |
+| **🎯 Modular Manipulation Engine** | End-to-end perception and trajectory generation pipeline that pairs zero-shot segmentation with geometric 6D grasp generation. | `SAM` `YOLO` `GraspNet` `MoveIt` | 🟢 Active |
+| **🤖 Multi-Agent Fleet Coordinator** | Decentralized agent system for task allocation and action planning in cooperative multi-robot execution. | `Python` `LangGraph` `Multi-Agent AI` | 🟡 In progress |
+
+### 🎬 System Executions & Demos
+
+| OpenVLA Action Prediction | Wrist-Camera Trajectory Generation |
+| --- | --- |
+|  |  |
+
 # 🔬 Research & Technical Focus
 
 ### 🤖 Vision-Language-Action (VLA) & Embodied AI
@@ -97,21 +112,6 @@ I develop modular perception-to-action pipelines for the **TIAGo** mobile manipu
 
 I design distributed planning architectures in which heterogeneous LLM and VLM agents coordinate **high-level task allocation, spatial reasoning, and real-time execution** in shared physical spaces.
 
-# ⚡ Featured Projects
-
-| Project | Description | Tech Stack | Status |
-| --- | --- | --- | --- |
-| **🦾 OpenVLA + TIAGo** | Fine-tuning vision-language-action models on wrist-camera streams for precise target grasping and real-world manipulation tasks. | `PyTorch` `OpenVLA` `ROS` `TIAGo` | 🟢 Active |
-| **📹 Hand-Eye Dataset Pipeline** | Standardized demonstration collection pipeline that combines wrist-camera observations and arm poses into RLDS datasets compatible with Open X-Embodiment workflows. | `TFDS` `NumPy` `ROS` `OpenCV` | 🟢 Active |
-| **🎯 Modular Manipulation Engine** | End-to-end perception and trajectory generation pipeline that pairs zero-shot segmentation with geometric 6D grasp generation. | `SAM` `YOLO` `GraspNet` `MoveIt` | 🟢 Active |
-| **🤖 Multi-Agent Fleet Coordinator** | Decentralized agent system for task allocation and action planning in cooperative multi-robot execution. | `Python` `LangGraph` `Multi-Agent AI` | 🟡 In progress |
-
-### 🎬 System Executions & Demos
-
-| OpenVLA Action Prediction | Wrist-Camera Trajectory Generation |
-| --- | --- |
-|  |  |
-
 # 🛠 Tech Stack & Frameworks
 
 ### **Robotics & Simulation**
@@ -132,6 +132,12 @@ I design distributed planning architectures in which heterogeneous LLM and VLM a
 ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black)
 ![PCL](https://img.shields.io/badge/Point_Cloud_Library-336699?style=for-the-badge&logoColor=white)
 
+# 📫 Let's Connect & Collaborate
+
+I welcome conversations about research collaborations, robotics engineering challenges, and new ideas in embodied AI.
+
+### ⚡ *Building intelligent robotic systems for real-world settings, with the goal of improving people’s lives.*
+
 <!-- 🐍 CONTRIBUTION SNAKE GRAPH -->
 <h2 align="center">🐍 Contribution Graph</h2>
 
@@ -151,12 +157,6 @@ I design distributed planning architectures in which heterogeneous LLM and VLM a
 </p>
 
 <br>
-
-# 📫 Let's Connect & Collaborate
-
-I welcome conversations about research collaborations, robotics engineering challenges, and new ideas in embodied AI.
-
-### ⚡ *Building intelligent robotic systems for real-world settings, with the goal of improving people’s lives.*
 
 ## Robotics in motion
 
