@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title description">
+<title id="title">Lorenzo Guiducci: Biomedical Robotics and Embodied AI</title>
+<desc id="description">An illustrated manipulator tracks an amber target. Teal scan lines and a moving signal trace the perception-to-action loop.</desc>
+<defs>
+ <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#08131c"/><stop offset="1" stop-color="#102838"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#236878" stop-opacity=".48"/><stop offset="1" stop-color="#236878" stop-opacity="0"/></radialGradient>
+ <linearGradient id="joint"><stop stop-color="#84dfd1"/><stop offset="1" stop-color="#367e8e"/></linearGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#7199aa" stroke-opacity=".14"/></pattern>
+</defs>
+<style>
+ .scan{animation:scan 5s ease-in-out infinite}
+ .orbit{animation:rotate 16s linear infinite;transform-origin:956px 165px}
+ .pulse{animation:pulse 3s ease-in-out infinite}
+ .flow{stroke-dasharray:13 282;animation:signal 5s linear infinite}
+ @keyframes scan{0%,100%{transform:translateY(-46px);opacity:.28}50%{transform:translateY(45px);opacity:.9}}
+ @keyframes rotate{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.40}50%{opacity:1}}
+ @keyframes signal{from{stroke-dashoffset:290}to{stroke-dashoffset:0}}
+ @media(prefers-reduced-motion:reduce){.scan,.orbit,.pulse,.flow{animation:none}}
+</style>
+<rect x="1" y="1" width="1118" height="328" rx="25" fill="url(#background)" stroke="#325064" stroke-width="2"/>
+<rect x="620" y="33" width="462" height="260" rx="14" fill="url(#grid)" stroke="#385967"/>
+<ellipse cx="876" cy="170" rx="210" ry="130" fill="url(#halo)"/>
+<g fill="none" stroke="#2e5261" stroke-width="1">
+ <path d="M645 232H1058M645 255H1058M645 272H1058M715 293l90-61m-18 61 39-61m29 61-8-61m80 61-58-61m130 61-108-61"/>
+ <path d="M650 71v-17h16m371 0h18v17m-405 184v17h16m371 0h18v-17" stroke="#82ded0" opacity=".69"/>
+</g>
+<g fill="#a5ddd4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2"><text x="654" y="82">MANIPULATION LOOP</text><text x="653" y="274">RGB-D  /  POLICY  /  CONTROL</text></g>
+<path d="M762 235 L801 156 L879 111 L924 153" fill="none" stroke="#183640" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M762 235 L801 156 L879 111 L924 153" fill="none" stroke="url(#joint)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="flow" d="M762 235 L801 156 L879 111 L924 153" fill="none" stroke="#e9fff7" stroke-width="3" stroke-linecap="round"/>
+<path d="M727 238h69l10 15h-88z" fill="#204b5a" stroke="#56a99f"/>
+<g fill="#11323f" stroke="#8ce5d2" stroke-width="2"><circle cx="762" cy="235" r="13"/><circle cx="801" cy="156" r="15"/><circle cx="879" cy="111" r="14"/><circle cx="924" cy="153" r="10"/></g>
+<path d="M926 149l18-5 12 7m-28 6 13 14 15-3" fill="none" stroke="#bcebdd" stroke-linecap="round" stroke-width="3"/>
+<g fill="none" stroke="#edba7e">
+ <circle class="orbit" cx="956" cy="165" r="31" stroke-dasharray="27 8 4 8" opacity=".76"/>
+ <rect class="pulse" x="946" y="155" width="20" height="20" rx="3" transform="rotate(45 956 165)" fill="#e9a768" fill-opacity=".29" stroke-width="2"/>
+</g>
+<path class="scan" d="M965 165h82" fill="none" stroke="#74e6d3" stroke-width="1.5" opacity=".58"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+ <rect x="45" y="51" width="226" height="30" rx="15" fill="#17323a" stroke="#315c65"/>
+ <circle class="pulse" cx="64" cy="66" r="4" fill="#88e3cd"/>
+ <text x="78" y="70" fill="#b4e9dc" font-size="12" font-weight="680" letter-spacing="1.65">EMBODIED AI / ROBOTICS</text>
+ <text x="44" y="150" fill="#edf8f7" font-size="57" font-weight="730" letter-spacing="-2">Lorenzo Guiducci</text>
+ <text x="47" y="195" fill="#b6d2d7" font-size="23" font-weight="500">Biomedical Robotics &amp; Embodied AI</text>
+ <path d="M47 229h521" stroke="#315365"/>
+ <text x="47" y="264" fill="#99bbb8" font-size="16" letter-spacing=".15">Assistive robotics · Manipulation · Multi-robot systems</text>
+</g>
+</svg>
