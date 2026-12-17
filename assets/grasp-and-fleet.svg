@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="280" viewBox="0 0 1040 280" role="img" aria-labelledby="title desc">
+<title id="title">Grasping and multi-robot coordination</title>
+<desc id="desc">Two animated schematics: a gripper approaches and lifts an object; a planner routes tasks to two robots. These are conceptual illustrations.</desc>
+<style>
+  .head{animation:head 6s ease-in-out infinite}
+  .object{animation:object 6s ease-in-out infinite}
+  .jawL{animation:jawL 6s ease-in-out infinite}
+  .jawR{animation:jawR 6s ease-in-out infinite}
+  .pulse{stroke-dasharray:13 300; animation:pulse 5s linear infinite}
+  .later{animation-delay:1.55s}.linkLight{animation:light 5s ease-in-out infinite}
+  @keyframes head{0%,100%{transform:translateY(-21px)}24%,43%{transform:translateY(17px)}60%,79%{transform:translateY(-26px)}94%{transform:translateY(17px)}}
+  @keyframes object{0%,43%,94%,100%{transform:translateY(0)}60%,79%{transform:translateY(-43px)}}
+  @keyframes jawL{0%,32%,95%,100%{transform:translateX(-3px)}43%,91%{transform:translateX(6px)}}
+  @keyframes jawR{0%,32%,95%,100%{transform:translateX(3px)}43%,91%{transform:translateX(-6px)}}
+  @keyframes pulse{from{stroke-dashoffset:296}to{stroke-dashoffset:0}}
+  @keyframes light{0%,65%,100%{opacity:.55}34%,46%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.head,.object,.jawL,.jawR,.pulse,.linkLight{animation:none}}
+</style>
+<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="24" height="24"><path d="M24 0H0V24" fill="none" stroke="#688b9c" stroke-opacity=".15"/></pattern></defs>
+<g fill="#0b1c28" stroke="#355567" stroke-width="1.6">
+ <rect x="1" y="1" width="509" height="278" rx="20"/>
+ <rect x="530" y="1" width="509" height="278" rx="20"/>
+</g>
+<rect x="29" y="94" width="452" height="129" rx="11" fill="url(#grid)" stroke="#264554"/>
+<rect x="559" y="94" width="452" height="129" rx="11" fill="url(#grid)" stroke="#264554"/>
+<g fill="#a5d9d4" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2"><text x="29" y="35">ROBOTIC MANIPULATION</text><text x="559" y="35">MULTI-ROBOT SYSTEMS</text></g>
+<g fill="#eaf7f5" font-family="system-ui, sans-serif" font-size="30" font-weight="680"><text x="29" y="74">Approach · Grasp · Lift</text><text x="559" y="74">Decompose · Assign · Execute</text></g>
+<path d="M167 200H342m-87-94v96" stroke="#395766" stroke-dasharray="4 5"/>
+<ellipse cx="255" cy="199" rx="26" ry="3" fill="#060f16" opacity=".8"/>
+<g class="object"><rect x="243" y="177" width="24" height="23" rx="3" fill="#c28665" stroke="#ffce97" stroke-width="1.4"/><path d="M247 182h16" stroke="#ffd5aa" opacity=".6"/></g>
+<g class="head" stroke="#9ce8d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M255 106v23m-24 0h48"/>
+ <path class="jawL" d="M230 132v25l12 5"/><path class="jawR" d="M280 132v25l-12 5"/>
+ <circle cx="255" cy="130" r="5" fill="#102c3c" stroke-width="1.8"/>
+</g>
+<g fill="#86bfbf" font-family="ui-monospace, monospace" font-size="12"><text x="64" y="153">GRIPPER</text><text x="345" y="192">OBJECT</text></g>
+<g fill="none" stroke-width="2.5">
+ <path d="M786 144Q832 144 858 124H904M786 172Q832 172 858 193H904" stroke="#405b69"/>
+ <path class="pulse" d="M786 144Q832 144 858 124H904" stroke="#95ebd1"/>
+ <path class="pulse later" d="M786 172Q832 172 858 193H904" stroke="#efb983"/>
+</g>
+<g fill="#12323d" stroke="#599b9d"><rect x="591" y="129" width="195" height="57" rx="8"/><rect x="905" y="105" width="82" height="38" rx="7"/><rect x="905" y="174" width="82" height="38" rx="7"/></g>
+<g fill="#e6f4f3" font-family="system-ui, sans-serif" font-size="14" font-weight="600"><text x="613" y="162">Mission planner</text><text x="921" y="129">Robot A</text><text x="921" y="198">Robot B</text></g>
+<circle class="linkLight" cx="763" cy="157" r="5" fill="#8fe3d2"/>
+<g fill="#a8c6ce" font-family="system-ui, sans-serif" font-size="14"><text x="30" y="253">Conceptual sketch of a grasp sequence</text><text x="560" y="253">Conceptual sketch of coordinated task allocation</text></g>
+</svg>
