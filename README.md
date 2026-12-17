@@ -163,3 +163,7 @@ I welcome conversations about research collaborations, robotics engineering chal
 <p align="center">
   <img src="./assets/perception-flow.svg" width="100%" alt="An animated signal travels from RGB-D perception and language to planning and robot execution." />
 </p>
+
+<p align="center">
+  <img src="./assets/grasp-and-fleet.svg" width="100%" alt="Two animated schematics: a gripper approaches and lifts an object, and a mission planner assigns tasks to two robots." />
+</p>
