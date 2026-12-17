@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="172" viewBox="0 0 1040 172" role="img" aria-labelledby="t d">
+<title id="t">From perception to robot execution</title><desc id="d">A signal moves across three stages: perceive, plan and act.</desc>
+<style>
+ .signal{animation:stream 5s linear infinite;stroke-dasharray:16 110}
+ .next{animation-delay:1.55s}.light{animation:light 5s ease-in-out infinite}.delay1{animation-delay:1.5s}.delay2{animation-delay:3s}
+ @keyframes stream{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+ @keyframes light{0%,50%,100%{opacity:.4}25%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){.signal,.light{animation:none}}
+</style>
+<rect x="1" y="1" width="1038" height="170" rx="19" fill="#0b1b25" stroke="#365567" stroke-width="2"/>
+<g stroke="#385969" fill="#102632" stroke-width="1.4">
+ <rect x="21" y="24" width="279" height="124" rx="12"/><rect x="381" y="24" width="278" height="124" rx="12"/><rect x="740" y="24" width="279" height="124" rx="12"/>
+</g>
+<g stroke="#39586a" stroke-width="2"><path d="M300 86h81M659 86h81"/></g>
+<g stroke="#8fe3d2" stroke-width="3" stroke-linecap="round"><path class="signal" d="M305 86h71"/><path class="signal next" d="M664 86h71"/></g>
+<g fill="#94e5d0"><circle class="light" cx="46" cy="52" r="5"/><circle class="light delay1" cx="406" cy="52" r="5"/></g><circle class="light delay2" cx="765" cy="52" r="5" fill="#e8b47d"/>
+<g fill="#e8f4f3" font-family="system-ui, Segoe UI, sans-serif" font-size="26" font-weight="700">
+ <text x="45" y="95">Perceive</text><text x="405" y="95">Plan</text><text x="764" y="95">Act</text>
+</g>
+<g fill="#a9c5cb" font-family="ui-monospace, Consolas, monospace" font-size="15">
+ <text x="45" y="123">RGB-D and language</text><text x="405" y="123">Grasp and task planning</text><text x="764" y="123">Robot execution</text>
+</g>
+</svg>
