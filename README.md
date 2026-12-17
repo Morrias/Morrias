@@ -23,7 +23,7 @@
 
 </p>
 
-<i>"Bridging Artificial Intelligence and Physical Robotics through Embodied Foundation Models."</i>
+<i>Connecting AI and physical robotics through embodied foundation models.</i>
 
 </div>
 
@@ -33,22 +33,22 @@
 
 ```python
 class LorenzoGuiducci:
-    role = "Robotics & Embodied AI Researcher applied to Biomedical Field"
+    role = "Robotics and Embodied AI Researcher in Biomedical Applications"
     domain = [
         "Vision-Language-Action (VLA) Models", 
         "Autonomous Manipulation",
-        "Multi-Agentic Architecture",
+        "Multi-Agent Architectures",
         "LLMs",
-        "Creating Datasets"
+        "Dataset Development"
     ]
     
     interests = [
         "VLA Fine-Tuning",
         "Robotic Manipulation & Grasping",
         "Spatial AI & Promptable Segmentation",
-        "Multi-Agent System (MAS)",
-        "Demonstration-based Learning (LfD)",
-        "LLMs and prompt optimization",
+        "Multi-Agent Systems (MAS)",
+        "Learning from Demonstration (LfD)",
+        "Large Language Models and Prompt Optimization",
         "Reinforcement Learning"
     ]
 
@@ -57,7 +57,7 @@ class LorenzoGuiducci:
         "OpenVLA",
         "ROS", 
         "MoveIt",
-        "Grasping architecture",
+        "Grasp Planning Architecture",
         "PyTorch / HuggingFace Transformers",
         "Gazebo Simulation Environment",
         "MAS"
@@ -71,19 +71,19 @@ class LorenzoGuiducci:
 
 ### 🤖 Vision-Language-Action (VLA) & Embodied AI
 
-Research on end-to-end multi-modal models mapping visual observations and natural language instructions directly into executable robot end-effector control actions.
+I study end-to-end multimodal models that map **visual observations and natural-language instructions** directly to executable control actions for a robot end effector.
 
-* Creating custom datasets for novel or unmapped robotic platforms.
-* Fine-tuning VLA frameworks on custom trajectory datasets.
-* Cross-domain generalization (sim-to-real transfer).
-* Real-time inference optimization for low-latency robotic loops.
-* Benchmarking capabilities and comparison between different models.
+* Building custom datasets for new or previously unmapped robotic platforms.
+* Fine-tuning VLA models on custom trajectory datasets.
+* Studying cross-domain generalization, including sim-to-real transfer.
+* Optimizing real-time inference for low-latency robot control loops.
+* Benchmarking and comparing model capabilities.
 
 ---
 
 ### 🦾 TIAGo Manipulation & Spatial Perception
 
-Developing modular perception-to-action control pipelines using the **TIAGo** mobile manipulator platform with the built-in camera and with an additional intel realsense d435i.
+I develop modular perception-to-action pipelines for the **TIAGo** mobile manipulator, using its built-in camera and an additional **Intel RealSense D435i**.
 
 ```
 📷 RGB-D or Wrist Cam ──► 🧠 Computer Vision ──► 🎯 6D Pose & Grasp ──► 🦾 Motion Planning ──► 🤖 Execution
@@ -92,19 +92,19 @@ Developing modular perception-to-action control pipelines using the **TIAGo** mo
 ```
 
 ---
-HERE
+
 ### 🧠 Multi-Agent Robotic Systems
 
-Designing distributed planning architectures where heterogenous LLM/VLM agents coordinate high-level task allocation, spatial reasoning, and real-time execution in shared physical spaces.
+I design distributed planning architectures in which heterogeneous LLM and VLM agents coordinate **high-level task allocation, spatial reasoning, and real-time execution** in shared physical spaces.
 
 # ⚡ Featured Projects
 
 | Project | Description | Tech Stack | Status |
 | --- | --- | --- | --- |
-| **🦾 OpenVLA + TIAGo** | Fine-tuning Vision-Language-Action models for precise target grasping and real-world manipulation tasks using wrist-camera input streams. | `PyTorch` `OpenVLA` `ROS` `TIAGo` | 🟢 Active |
-| **📹 Hand-Eye Dataset Pipeline** | Standardized demonstration collection pipeline generating Open-X Embodiment / RLDS format datasets from wrist-mounted cameras and arm poses. | `TFDS` `NumPy` `ROS` `OpenCV` | 🟢 Active |
-| **🎯 Modular Manipulation Engine** | Complete visual perception and trajectory synthesis pipeline combining zero-shot segmentation with geometric 6D grasp generation. | `SAM` `YOLO` `GraspNet` `MoveIt` | 🟢 Active |
-| **🤖 Multi-Agent Fleet Coordinator** | Decentralized task-allocation and action-planning agent system for cooperative multi-robot task completion. | `Python` `LangGraph` `Multi-Agent AI` | 🟡 W.I.P. |
+| **🦾 OpenVLA + TIAGo** | Fine-tuning vision-language-action models on wrist-camera streams for precise target grasping and real-world manipulation tasks. | `PyTorch` `OpenVLA` `ROS` `TIAGo` | 🟢 Active |
+| **📹 Hand-Eye Dataset Pipeline** | Standardized demonstration collection pipeline that combines wrist-camera observations and arm poses into RLDS datasets compatible with Open X-Embodiment workflows. | `TFDS` `NumPy` `ROS` `OpenCV` | 🟢 Active |
+| **🎯 Modular Manipulation Engine** | End-to-end perception and trajectory generation pipeline that pairs zero-shot segmentation with geometric 6D grasp generation. | `SAM` `YOLO` `GraspNet` `MoveIt` | 🟢 Active |
+| **🤖 Multi-Agent Fleet Coordinator** | Decentralized agent system for task allocation and action planning in cooperative multi-robot execution. | `Python` `LangGraph` `Multi-Agent AI` | 🟡 In progress |
 
 ### 🎬 System Executions & Demos
 
@@ -133,7 +133,6 @@ Designing distributed planning architectures where heterogenous LLM/VLM agents c
 ![PCL](https://img.shields.io/badge/Point_Cloud_Library-336699?style=for-the-badge&logoColor=white)
 
 <!-- 🐍 CONTRIBUTION SNAKE GRAPH -->
-<!-- 🐍 CONTRIBUTION SNAKE GRAPH -->
 <h2 align="center">🐍 Contribution Graph</h2>
 
 <p align="center">
@@ -155,9 +154,9 @@ Designing distributed planning architectures where heterogenous LLM/VLM agents c
 
 # 📫 Let's Connect & Collaborate
 
-I am always open to discussing research collaborations, robotics engineering challenges, or novel embodied AI ideas.
+I welcome conversations about research collaborations, robotics engineering challenges, and new ideas in embodied AI.
 
-### ⚡ *Building the next generation of intelligent, real-world robotic systems for a better world.*
+### ⚡ *Building intelligent robotic systems for real-world settings, with the goal of improving people’s lives.*
 
 ## Robotics in motion
 
